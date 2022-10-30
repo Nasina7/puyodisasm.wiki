@@ -7,6 +7,7 @@ I figured I'd move this here instead of cluttering the Readme.
 - [ ] Identify "Unknown" and "Missing" data
 - [ ] Make a compressor for the Art compression
 - [ ] Document a lot of game code
+- [ ] Make the sound driver shiftable
 - [ ] Document the Sound Driver, Music, Etc...
 
 # Todo: (Done)
