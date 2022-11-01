@@ -5,8 +5,8 @@ I figured I'd move this here instead of cluttering the Readme.
 - [ ] Split BG mappings into Files
 - [ ] Fix all instances of "BAD CODE" and "MISSING POINTER" in the repo
 - [ ] Identify "Unknown" and "Missing" data (Art, Palettes, Sprite Mappings)
-- [ ] Make a compressor for the Art compression
 - [ ] Document a lot of game code
+- [ ] Make a compressor for the Art compression
 - [ ] Make the sound driver shiftable
 - [ ] Document the Sound Driver, Music, Etc...
 
