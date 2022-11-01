@@ -1,6 +1,6 @@
 I figured I'd move this here instead of cluttering the Readme.
 
-# Todo:
+## Todo:
 
 - [ ] Split BG mappings into Files
 - [ ] Fix all instances of "BAD CODE" and "MISSING POINTER" in the repo
@@ -10,7 +10,7 @@ I figured I'd move this here instead of cluttering the Readme.
 - [ ] Make the sound driver shiftable
 - [ ] Document the Sound Driver, Music, Etc...
 
-# Todo: (Done)
+## Todo: (Done)
 - [x] Make the Game Shiftable
 	- Note: All *known* shiftability issues are fixed.  If you encounter any, please open an issue and let me know.
 - [x] Split Art into Files
