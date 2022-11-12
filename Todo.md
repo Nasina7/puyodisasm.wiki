@@ -3,7 +3,7 @@ I figured I'd move this here instead of cluttering the Readme.
 ## Todo:
 
 - [ ] Split BG mappings into Files
-- [ ] Fix all instances of "BAD CODE" and "MISSING POINTER" in the repo
+- [ ] Check all instances of "MISSING POINTER" in the repo
 - [ ] Identify "Unknown" and "Missing" data (Art, Palettes, Sprite Mappings)
 - [ ] Document a lot of game code
 - [ ] Make a compressor for the Art compression
@@ -16,4 +16,5 @@ I figured I'd move this here instead of cluttering the Readme.
 - [x] Split Art into Files
 - [x] Split Palettes into Files
 - [x] Disassemble the Sound Driver
+- [x] Fix all instances of "BAD CODE" in the repo
 - [x] Split Sprite Mappings into files
