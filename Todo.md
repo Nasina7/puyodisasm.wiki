@@ -2,7 +2,7 @@ I figured I'd move this here instead of cluttering the Readme.
 
 ## Todo:
 
-
+- [ ] Finish Disassembling Cutscene Data
 - [ ] Check all instances of "MISSING POINTER" in the repo
 - [ ] Identify "Unknown" and "Missing" data (Art, Palettes, Sprite Mappings)
 - [ ] Document Sprite Animation Data
