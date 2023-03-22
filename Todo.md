@@ -6,7 +6,6 @@ I figured I'd move this here instead of cluttering the Readme.
 - [ ] Document Animation Data
 - [ ] Document a lot of game code
 - [ ] Make a compressor for the Art compression
-- [ ] Make the sound driver shiftable
 - [ ] Document the Sound Driver, Music, Etc...
 
 ## Todo: (Done)
@@ -19,3 +18,4 @@ I figured I'd move this here instead of cluttering the Readme.
 - [x] Split Sprite Mappings into files
 - [x] Split BG mappings into Files
 - [x] Finish Disassembling Cutscene Data
+- [x] Make the sound driver shiftable
